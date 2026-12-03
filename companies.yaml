@@ -330,6 +330,15 @@ greenhouse:
   # Commercial Systems direction is closest. No H1B signal recorded.)
   - canonical
 
+  # --- Added 2026-12-02: discovered via 1point3acres 面经 scan (72h watch) ---
+  # Verified live via GET boards-api.greenhouse.io/v1/boards/pitchbookdata/jobs
+  # (HTTP 200, 19 jobs) by the watch task AND re-verified by the main agent
+  # 2026-12-02 (same count). Brand cross-checked via boards-api name
+  # ("PitchBook Data").
+  # `pitchbookdata` = PitchBook (financial data / private-markets research
+  # platform, Seattle HQ; 19 jobs). No H1B signal recorded.
+  - pitchbookdata
+
 lever:
   # notion -> moved to Ashby (slug `notion`, verified live 2026-09-27)
   # netlify -> moved to Greenhouse (slug `netlify`, verified live 2026-09-27)
@@ -844,6 +853,14 @@ ashby:
   - cerebras
   - grow-therapy
 
+  # --- Added 2026-12-02: discovered via 1point3acres 面经 scan (72h watch) ---
+  # Verified live via GET api.ashbyhq.com/posting-api/job-board/chartahealth
+  # (HTTP 200, 19 jobs) by the watch task AND re-verified by the main agent
+  # 2026-12-02 (same count). Brand cross-checked via job titles/JD text.
+  # `chartahealth` = Charta Health (healthcare AI / clinical documentation;
+  # 19 jobs). No H1B signal recorded.
+  - chartahealth
+
 # --------------------------------------------------------------------------
 # Companies requested but NOT addable with the current ATS adapters
 # (checked 2026-09-27 — none resolve on Greenhouse/Lever/Ashby):
@@ -1175,6 +1192,40 @@ ashby:
 #   - inception : GH/Lever/Ashby `inception`/`inceptionlabs` all 404 —
 #     no public ATS (source was an 11-20 店面 post,补报 in the 11-23
 #     round); do not re-verify routinely.
+#
+# Checked 2026-11-26 (discovered via 1point3acres 面经 scan, 72h watch):
+#   - micro1 : GH/Lever/Ashby `micro1` all 404 — no public ATS
+#     (micro1, Inc., SF AI data lab, own portal jobs.micro1.ai; source
+#     was a Senior Full Stack AI contract post 2026-11-25, mostly
+#     hourly contract expert roles); do not re-verify routinely.
+#
+# Checked 2026-11-29 (discovered via 1point3acres 面经 scan, 72h watch):
+#   - grab : GH/Lever/Ashby `grab` all 404 — no public ATS (Grab, own
+#     careers page; source was a Singapore Senior Full Stack HR 面经
+#     2026-11-27); do not re-verify routinely.
+#   - rivian : GH/Lever/Ashby `rivian` all 404 — no public ATS (Rivian,
+#     own careers page; source was a 2026-11-27 过经); do not re-verify
+#     routinely.
+#   - multiplier : GH/Lever/Ashby `multiplier` all 404; Ashby
+#     `multiplier-holdings` is 1 SF sales role (Rooled.com), brand
+#     mismatch with the Singapore company in the source post; do not
+#     re-verify routinely.
+#   - breeze : Ashby `breeze` board verified (15 jobs, Sequoia-backed
+#     payments fintech, NY Full Stack/Senior SWE roles posted
+#     2026-11-24/25) BUT US JDs state "We are not supporting Visa
+#     sponsorship or transfers at this time" (Multicoin mirror JD,
+#     2026-02-06) — excluded per sweep sponsorship rule; re-verify only
+#     if a live JD shows sponsorship language.
+#
+# Checked 2026-12-02 (discovered via 1point3acres 面经 scan, 72h watch):
+#   - anduril : GH `andurilindustries` board VERIFIED (2,628 jobs) BUT
+#     NOT added — Anduril Industries is a defense contractor; ITAR /
+#     US-person requirement expected on its roles (same class as the
+#     SpaceX standing exclusion). Her H-1B status bars it; re-verify
+#     only if a live JD shows sponsorship/transfer support.
+#   - graviton : GH/Lever/Ashby `graviton` and Ashby `graviton-research`
+#     all 404 — no public ATS (Graviton Research Capital, quant trading;
+#     source was a 2026-11-30 面经); do not re-verify routinely.
 #
 # Checked 2026-09-27 (second user batch: Bloomberg/UiPath/Uber/SpaceX/etc.):
 #   - bloomberg, uber, citadel/citadelsecurities, pramaana/pramaanalabs :
