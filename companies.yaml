@@ -339,6 +339,16 @@ greenhouse:
   # platform, Seattle HQ; 19 jobs). No H1B signal recorded.
   - pitchbookdata
 
+  # --- Added 2026-12-05: discovered via 1point3acres 面经 scan (72h watch) ---
+  # Verified live via GET boards-api.greenhouse.io/v1/boards/pendo/jobs
+  # (HTTP 200, 19 jobs) by the watch task AND re-verified by the main agent
+  # 2026-12-05 (same count). Brand cross-checked via board name/titles.
+  # `pendo` = Pendo (product analytics SaaS, Raleigh HQ; 19 jobs; the SWE
+  # roles on the board are all Raleigh onsite). No H1B signal recorded.
+  # NOTE: the bare /v1/boards/<slug> endpoint no longer returns jobs —
+  # use the /jobs endpoint for counts.
+  - pendo
+
 lever:
   # notion -> moved to Ashby (slug `notion`, verified live 2026-09-27)
   # netlify -> moved to Greenhouse (slug `netlify`, verified live 2026-09-27)
@@ -861,6 +871,18 @@ ashby:
   # 19 jobs). No H1B signal recorded.
   - chartahealth
 
+  # --- Added 2026-12-05: discovered via 1point3acres 面经 scan (72h watch) ---
+  # Verified live via GET api.ashbyhq.com/posting-api/job-board/parallel
+  # (HTTP 200, 46 jobs) by the watch task AND re-verified by the main agent
+  # 2026-12-05 (same count). Brand cross-checked via JD text
+  # ("Parallel is a web infrastructure company…").
+  # `parallel` = Parallel Web Systems (parallel.ai; AI web infrastructure;
+  # 46 jobs; SF/Palo Alto/Austin/NY, 5 days onsite; MTS backend/API, core
+  # infra, DevEx, Deployed Engineer). JD benefits explicitly list
+  # "Visa sponsorships". WARNING: Greenhouse `parallel` is a DIFFERENT
+  # company (Parallel Systems, autonomous rail) — do not add GH parallel.
+  - parallel
+
 # --------------------------------------------------------------------------
 # Companies requested but NOT addable with the current ATS adapters
 # (checked 2026-09-27 — none resolve on Greenhouse/Lever/Ashby):
@@ -1226,6 +1248,17 @@ ashby:
 #   - graviton : GH/Lever/Ashby `graviton` and Ashby `graviton-research`
 #     all 404 — no public ATS (Graviton Research Capital, quant trading;
 #     source was a 2026-11-30 面经); do not re-verify routinely.
+#
+# Checked 2026-12-05 (discovered via 1point3acres 面经 scan, 72h watch):
+#   - starbucks, gupshup, latenthealth, fanatics, american-express,
+#     at-t, fiverings, maven-securities : GH/Lever/Ashby all 404 — no
+#     public ATS (own careers platforms); do not re-verify routinely.
+#     (Latent Health source was a 2026-12-04 面经帖, nickname "蓝灯";
+#     Five Rings and Maven Securities are quant firms.)
+#   - parallel (Greenhouse) : GH `parallel` board is Parallel Systems
+#     (autonomous battery-rail company, ~20 jobs) — NOT Parallel Web
+#     Systems (parallel.ai). Name collision; do NOT add GH `parallel`.
+#     Parallel Web Systems is on Ashby only (`parallel`, added above).
 #
 # Checked 2026-09-27 (second user batch: Bloomberg/UiPath/Uber/SpaceX/etc.):
 #   - bloomberg, uber, citadel/citadelsecurities, pramaana/pramaanalabs :
