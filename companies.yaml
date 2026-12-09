@@ -349,6 +349,19 @@ greenhouse:
   # use the /jobs endpoint for counts.
   - pendo
 
+  # --- Added 2026-12-08: discovered via 1point3acres 面经 scan (72h watch) ---
+  # Verified live via GET boards-api.greenhouse.io/v1/boards/nexhealth/jobs
+  # (HTTP 200, 50 jobs) by the watch task AND re-verified by the main agent
+  # 2026-12-08 (same count). Brand cross-checked via board jobs' apply URLs
+  # (nexhealth.com careers).
+  # `nexhealth` = NexHealth (healthcare API platform / Synchronizer, SF HQ;
+  # 50 jobs; SWE roles incl. Seattle Senior Fullstack Practice Eng, Senior
+  # Platform SF/Seattle, Senior Security Seattle; one non-Senior role,
+  # Software Engineer - API, US). No H1B/sponsorship line in any JD —
+  # silence = treated as sponsored per sweep rule; JD-level re-check still
+  # needed at sweep time. Mostly Senior-level board.
+  - nexhealth
+
 lever:
   # notion -> moved to Ashby (slug `notion`, verified live 2026-09-27)
   # netlify -> moved to Greenhouse (slug `netlify`, verified live 2026-09-27)
@@ -1259,6 +1272,11 @@ ashby:
 #     (autonomous battery-rail company, ~20 jobs) — NOT Parallel Web
 #     Systems (parallel.ai). Name collision; do NOT add GH `parallel`.
 #     Parallel Web Systems is on Ashby only (`parallel`, added above).
+#
+# Checked 2026-12-08 (discovered via 1point3acres 面经 scan, 72h watch):
+#   - oscar-health : GH `oscarhealth` re-verified 404 (already rejected
+#     2026-10-14, no public ATS); Lever/Ashby also 404 — still not
+#     addable. Source was a 2026-12-08 Backend 初面 post.
 #
 # Checked 2026-09-27 (second user batch: Bloomberg/UiPath/Uber/SpaceX/etc.):
 #   - bloomberg, uber, citadel/citadelsecurities, pramaana/pramaanalabs :
