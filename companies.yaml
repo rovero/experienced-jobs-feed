@@ -362,6 +362,24 @@ greenhouse:
   # needed at sweep time. Mostly Senior-level board.
   - nexhealth
 
+  # --- Added 2026-12-11: discovered via 1point3acres 面经 scan (72h watch) ---
+  # Verified live via GET boards-api.greenhouse.io/v1/boards/jumptrading/jobs
+  # (HTTP 200, 71 jobs) by the watch task AND re-verified by the main agent
+  # 2026-12-11 (same count). Brand cross-checked via job titles/locations
+  # (quant trading firm; Chicago/London/Singapore/Hong Kong).
+  # `jumptrading` = Jump Trading (quantitative trading; 71 jobs; mostly
+  # C++/Python quant and campus roles, distant locations — low fit, but
+  # the board is real). No H1B signal recorded.
+  - jumptrading
+
+  # --- Added 2026-12-17: discovered via 1point3acres 面经 scan (72h watch) ---
+  # Verified live via Greenhouse boards-api by the watch task (brand
+  # cross-checked via search). `capco` = Capco (financial-services
+  # consultancy; 656 jobs). `ripple` = Ripple (crypto/payments; 99 jobs).
+  # No H1B signal recorded; JD-level check still needed at sweep time.
+  - capco
+  - ripple
+
 lever:
   # notion -> moved to Ashby (slug `notion`, verified live 2026-09-27)
   # netlify -> moved to Greenhouse (slug `netlify`, verified live 2026-09-27)
@@ -426,6 +444,15 @@ lever:
   # `spotify` = Spotify (music streaming; "Account Executive -
   #   Commercial, Spotify Technology" confirms brand)
   - spotify
+
+  # --- Added 2026-12-11: discovered via 1point3acres 面经 scan (72h watch) ---
+  # Verified live via GET api.lever.co/v0/postings/hive (non-empty array)
+  # by the watch task AND re-verified by the main agent 2026-12-11
+  # (75 jobs; SF 57 / Seattle 17 / NY 1).
+  # `hive` = Hive (Hive.ai / Deploy; AI content-moderation platform;
+  # Seattle roles incl. Software Engineer - Frontend and Software
+  # Engineer - Backend, plus Senior variants). No H1B signal recorded.
+  - hive
 
 ashby:
   - ramp
@@ -896,6 +923,25 @@ ashby:
   # company (Parallel Systems, autonomous rail) — do not add GH parallel.
   - parallel
 
+  # --- Added 2026-12-11: discovered via 1point3acres 面经 scan (72h watch) ---
+  # Verified live via GET api.ashbyhq.com/posting-api/job-board/brainco
+  # (HTTP 200, 40 jobs) by the watch task AND re-verified by the main
+  # agent 2026-12-11 (same count). Brand cross-checked via job titles
+  # (AI Product Engineer / AI Platform Engineer; SF Bay Area, Abu Dhabi,
+  # Remote, NYC, London).
+  # `brainco` = Brain Co. (AI company; 40 jobs; mostly SF Bay Area and
+  # Abu Dhabi, 6 Remote). No H1B signal recorded.
+  - brainco
+
+  # --- Added 2026-12-17: discovered via 1point3acres 面经 scan (72h watch) ---
+  # Verified live via Ashby posting-api by the watch task (brand
+  # cross-checked via search). `fieldguide` = Fieldguide (36 jobs);
+  # `commure` = Commure (healthcare tech; 71 jobs); `outersignal` =
+  # OuterSignal (7 jobs). No H1B signal recorded.
+  - fieldguide
+  - commure
+  - outersignal
+
 # --------------------------------------------------------------------------
 # Companies requested but NOT addable with the current ATS adapters
 # (checked 2026-09-27 — none resolve on Greenhouse/Lever/Ashby):
@@ -1277,6 +1323,15 @@ ashby:
 #   - oscar-health : GH `oscarhealth` re-verified 404 (already rejected
 #     2026-10-14, no public ATS); Lever/Ashby also 404 — still not
 #     addable. Source was a 2026-12-08 Backend 初面 post.
+#
+# Checked 2026-12-11 (discovered via 1point3acres 面经 scan, 72h watch):
+#   - raydar, locus.sh, teradata, abnormal-security, grindr, qualcomm :
+#     no public ATS board found on Greenhouse/Lever/Ashby — not addable;
+#     do not re-verify routinely.
+#
+# Checked 2026-12-17 (discovered via 1point3acres 面经 scan, 72h watch):
+#   - nec-labs-america, xneeti, biofargo : no public ATS board found on
+#     Greenhouse/Lever/Ashby — not addable; do not re-verify routinely.
 #
 # Checked 2026-09-27 (second user batch: Bloomberg/UiPath/Uber/SpaceX/etc.):
 #   - bloomberg, uber, citadel/citadelsecurities, pramaana/pramaanalabs :
