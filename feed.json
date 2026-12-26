@@ -1,28 +1,116 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-25T19:15:45.205527+00:00",
-  "count": 14004,
+  "generated_at": "2026-12-26T18:01:20.606061+00:00",
+  "count": 13998,
   "jobs": [
+    {
+      "company": "Anthropic",
+      "title": "Legal Program Manager, AI Model Development",
+      "location": "San Francisco, CA | New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5516474008",
+      "source": "Greenhouse",
+      "posted": "2026-12-26T10:59:09-05:00",
+      "h1b_sponsor": "yes",
+      "years_min": 5,
+      "years_max": null
+    },
+    {
+      "company": "Purestorage",
+      "title": "Strategic Account Executive - Manufacturing\uff08\u30b9\u30c8\u30e9\u30c6\u30b8\u30c3\u30af\u55b6\u696d\u90e8 \u88fd\u9020\u696d\u62c5\u5f53\uff09",
+      "location": "Tokyo, Japan",
+      "url": "https://job-boards.greenhouse.io/purestorage/jobs/8492781",
+      "source": "Greenhouse",
+      "posted": "2026-12-25T22:48:58-05:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 5,
+      "years_max": null
+    },
+    {
+      "company": "Flexport",
+      "title": "Senior Manager, Trucking Procurement",
+      "location": "Atlanta, Georgia, United States",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8466481",
+      "source": "Greenhouse",
+      "posted": "2026-12-25T22:07:17-05:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 8,
+      "years_max": null
+    },
+    {
+      "company": "Legora",
+      "title": "Revenue Operations Manager, Field Operations",
+      "location": "London",
+      "url": "https://jobs.ashbyhq.com/legora/766a7f00-7836-497d-b8f9-24cd1454a6ff",
+      "source": "Ashby",
+      "posted": "2026-12-25T21:32:35.309+00:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 3,
+      "years_max": 7
+    },
+    {
+      "company": "Legora",
+      "title": "Revenue Operations Manager, Field Operations",
+      "location": "Sydney",
+      "url": "https://jobs.ashbyhq.com/legora/6e0c0546-10bc-46c1-880d-3624230b9795",
+      "source": "Ashby",
+      "posted": "2026-12-25T21:31:37.969+00:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 3,
+      "years_max": 7
+    },
+    {
+      "company": "Legora",
+      "title": "Revenue Operations Manager, Field Operations",
+      "location": "New York City",
+      "url": "https://jobs.ashbyhq.com/legora/00820aef-2db0-4bc6-82ce-44b9d2bdf677",
+      "source": "Ashby",
+      "posted": "2026-12-25T21:30:28.835+00:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 3,
+      "years_max": 7
+    },
+    {
+      "company": "Legora",
+      "title": "Revenue Operations Manager, Field Operations - SMB",
+      "location": "Stockholm HQ",
+      "url": "https://jobs.ashbyhq.com/legora/d18b37e3-7f22-4f61-9b1c-480ef0a965e9",
+      "source": "Ashby",
+      "posted": "2026-12-25T21:28:35.435+00:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 3,
+      "years_max": 7
+    },
+    {
+      "company": "Legora",
+      "title": "Revenue Operations Manager, Field Operations - SMB",
+      "location": "New York City",
+      "url": "https://jobs.ashbyhq.com/legora/2d594de7-188f-4072-8915-fba1a89e2e19",
+      "source": "Ashby",
+      "posted": "2026-12-25T21:28:27.558+00:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 3,
+      "years_max": 7
+    },
     {
       "company": "Salesforce",
       "title": "Government Affairs & Public Policy Manager",
       "location": "JR370467",
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Japan---Tokyo/Policy-Senior-Lead_JR370467",
       "source": "Workday",
-      "posted": "2026-12-25T19:13:59.341606+00:00",
+      "posted": "2026-12-25T17:58:00.603137+00:00",
       "h1b_sponsor": "yes",
       "years_min": null,
       "years_max": null
     },
     {
-      "company": "Samsara",
-      "title": "Senior Sales Engineer, France",
-      "location": "Remote - France",
-      "url": "https://www.samsara.com/company/careers/roles/8382746?gh_jid=8382746",
-      "source": "Greenhouse",
-      "posted": "2026-12-25T13:46:54-05:00",
+      "company": "Thomson Reuters",
+      "title": "Program Manager, Customer Data & AI Enablement",
+      "location": "Canada Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-program-manager-customer-data-ai-enablement-thomson-reuters-1139529",
+      "source": "RemoteOK",
+      "posted": "2026-12-25T15:00:22+00:00",
       "h1b_sponsor": "unknown",
-      "years_min": null,
+      "years_min": 7,
       "years_max": null
     },
     {
@@ -312,6 +400,39 @@
       "years_max": null
     },
     {
+      "company": "CrowdStrike",
+      "title": "Platform Professional Services Architect (Remote, MEX)",
+      "location": "North America",
+      "url": "https://remoteOK.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527",
+      "source": "RemoteOK",
+      "posted": "2026-12-25T02:40:23+00:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 8,
+      "years_max": null
+    },
+    {
+      "company": "CrowdStrike",
+      "title": "Subcontractor Manager - Incident Response Services (Remote)",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-subcontractor-manager-incident-response-services-remote-crowdstrike-1139525",
+      "source": "RemoteOK",
+      "posted": "2026-12-25T02:00:23+00:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 5,
+      "years_max": null
+    },
+    {
+      "company": "Current",
+      "title": "Senior Product Strategist (Freelance | Mat Leave)",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-strategist-freelance-mat-leave-current-1139523",
+      "source": "RemoteOK",
+      "posted": "2026-12-25T01:20:21+00:00",
+      "h1b_sponsor": "unknown",
+      "years_min": null,
+      "years_max": null
+    },
+    {
       "company": "Snowflake",
       "title": "Enterprise Account Executive",
       "location": "JP-Tokyo",
@@ -320,6 +441,28 @@
       "posted": "2026-12-25T01:07:31.094+00:00",
       "h1b_sponsor": "unknown",
       "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "GitLab",
+      "title": "Senior Revenue Analytics Analyst",
+      "location": "US Only",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-revenue-analytics-analyst-gitlab-1139522",
+      "source": "RemoteOK",
+      "posted": "2026-12-25T01:00:21+00:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 5,
+      "years_max": null
+    },
+    {
+      "company": "GitLab",
+      "title": "New Business Account Executive - DACH",
+      "location": "Europe",
+      "url": "https://remoteOK.com/remote-jobs/remote-new-business-account-executive-dach-gitlab-1139520",
+      "source": "RemoteOK",
+      "posted": "2026-12-25T00:20:20+00:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 5,
       "years_max": null
     },
     {
@@ -1038,39 +1181,6 @@
       "years_max": 12
     },
     {
-      "company": "Salesforce",
-      "title": "Account Executive, GRB Sales (Fukuoka)",
-      "location": "JR329547",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Japan---Fukuoka/Account-Executive--GRB-Sales--Fukuoka-_JR329547",
-      "source": "Workday",
-      "posted": "2026-12-24T19:13:59.341650+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Enterprise Account Executive - Mulesoft - Amsterdam",
-      "location": "JR373465",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Netherlands---Amsterdam/Enterprise-Account-Executive---Mulesoft---Amsterdam_JR373465",
-      "source": "Workday",
-      "posted": "2026-12-24T19:13:59.341640+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Lead / Senior AI Automation Offensive Security",
-      "location": "JR353563",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Lead-AI-Automation-Developer_JR353563",
-      "source": "Workday",
-      "posted": "2026-12-24T19:13:59.341631+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
       "company": "Fireworks",
       "title": "Compute Acquisition Lead",
       "location": "San Mateo",
@@ -1112,6 +1222,39 @@
       "posted": "2026-12-24T18:50:14.355+00:00",
       "h1b_sponsor": "unknown",
       "years_min": 10,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Account Executive, GRB Sales (Fukuoka)",
+      "location": "JR329547",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Japan---Fukuoka/Account-Executive--GRB-Sales--Fukuoka-_JR329547",
+      "source": "Workday",
+      "posted": "2026-12-24T17:58:00.603337+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Enterprise Account Executive - Mulesoft - Amsterdam",
+      "location": "JR373465",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Netherlands---Amsterdam/Enterprise-Account-Executive---Mulesoft---Amsterdam_JR373465",
+      "source": "Workday",
+      "posted": "2026-12-24T17:58:00.603318+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Lead / Senior AI Automation Offensive Security",
+      "location": "JR353563",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Lead-AI-Automation-Developer_JR353563",
+      "source": "Workday",
+      "posted": "2026-12-24T17:58:00.603173+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
       "years_max": null
     },
     {
@@ -1832,6 +1975,17 @@
     {
       "company": "Adyen",
       "title": "Enterprise Business Development Representative",
+      "location": "Prague",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/7645721",
+      "source": "Greenhouse",
+      "posted": "2026-12-24T04:12:27-05:00",
+      "h1b_sponsor": "unknown",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Adyen",
+      "title": "Enterprise Business Development Representative",
       "location": "Tokyo",
       "url": "https://job-boards.greenhouse.io/adyen/jobs/8415906",
       "source": "Greenhouse",
@@ -1839,28 +1993,6 @@
       "h1b_sponsor": "unknown",
       "years_min": 2,
       "years_max": 3
-    },
-    {
-      "company": "Adyen",
-      "title": "Enterprise Business Development Representative",
-      "location": "New York",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/7540715",
-      "source": "Greenhouse",
-      "posted": "2026-12-24T04:12:27-05:00",
-      "h1b_sponsor": "unknown",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Adyen",
-      "title": "Enterprise Business Development Representative",
-      "location": "Berlin",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/7656959",
-      "source": "Greenhouse",
-      "posted": "2026-12-24T04:12:27-05:00",
-      "h1b_sponsor": "unknown",
-      "years_min": null,
-      "years_max": null
     },
     {
       "company": "Adyen",
@@ -1876,8 +2008,8 @@
     {
       "company": "Adyen",
       "title": "Enterprise Business Development Representative",
-      "location": "Prague",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/7645721",
+      "location": "New York",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/7540715",
       "source": "Greenhouse",
       "posted": "2026-12-24T04:12:27-05:00",
       "h1b_sponsor": "unknown",
@@ -1889,6 +2021,17 @@
       "title": "Enterprise Business Development Representative",
       "location": "San Francisco",
       "url": "https://job-boards.greenhouse.io/adyen/jobs/7540718",
+      "source": "Greenhouse",
+      "posted": "2026-12-24T04:12:27-05:00",
+      "h1b_sponsor": "unknown",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Adyen",
+      "title": "Enterprise Business Development Representative",
+      "location": "Berlin",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/7656959",
       "source": "Greenhouse",
       "posted": "2026-12-24T04:12:27-05:00",
       "h1b_sponsor": "unknown",
@@ -2172,13 +2315,13 @@
     },
     {
       "company": "Adyen",
-      "title": "Senior Data Engineer",
-      "location": "Amsterdam",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/6919020",
+      "title": "Senior Employer Brand Program Manager, Events and Partnerships",
+      "location": "Chicago",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/8397314",
       "source": "Greenhouse",
       "posted": "2026-12-24T04:12:27-05:00",
       "h1b_sponsor": "unknown",
-      "years_min": 7,
+      "years_min": 8,
       "years_max": null
     },
     {
@@ -2194,20 +2337,9 @@
     },
     {
       "company": "Adyen",
-      "title": "Senior Employer Brand Program Manager, Events and Partnerships",
-      "location": "Chicago",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/8397314",
-      "source": "Greenhouse",
-      "posted": "2026-12-24T04:12:27-05:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 8,
-      "years_max": null
-    },
-    {
-      "company": "Adyen",
       "title": "Senior Enterprise Account Manager",
-      "location": "New York",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/6761934",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/6761918",
       "source": "Greenhouse",
       "posted": "2026-12-24T04:12:27-05:00",
       "h1b_sponsor": "unknown",
@@ -2217,8 +2349,8 @@
     {
       "company": "Adyen",
       "title": "Senior Enterprise Account Manager",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/6761918",
+      "location": "New York",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/6761934",
       "source": "Greenhouse",
       "posted": "2026-12-24T04:12:27-05:00",
       "h1b_sponsor": "unknown",
@@ -2305,8 +2437,8 @@
     {
       "company": "Adyen",
       "title": "Senior Manager, Global Retail Strategy",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/8420871",
+      "location": "New York",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/8445331",
       "source": "Greenhouse",
       "posted": "2026-12-24T04:12:27-05:00",
       "h1b_sponsor": "unknown",
@@ -2316,8 +2448,8 @@
     {
       "company": "Adyen",
       "title": "Senior Manager, Global Retail Strategy",
-      "location": "New York",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/8445331",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/8420871",
       "source": "Greenhouse",
       "posted": "2026-12-24T04:12:27-05:00",
       "h1b_sponsor": "unknown",
@@ -3678,281 +3810,6 @@
       "years_max": null
     },
     {
-      "company": "Salesforce",
-      "title": "Senior/Principal Forward Deployed Engineer - Agentic Voice",
-      "location": "JR349580",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Senior-Principal-Forward-Deployed-Engineer---Agentic-Voice_JR349580",
-      "source": "Workday",
-      "posted": "2026-12-23T19:14:00.326972+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Sales Development Representative (Taiwan Market)",
-      "location": "JR368161",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Taiwan---Remote/Sales-Development-Representative--Taiwan-Market-_JR368161",
-      "source": "Workday",
-      "posted": "2026-12-23T19:14:00.326959+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Territory Account Executive - Travel, Transportation & Hospitality",
-      "location": "JR371844",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Territory-Account-Executive---Travel--Transportation---Hospitality_JR371844",
-      "source": "Workday",
-      "posted": "2026-12-23T19:14:00.326953+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Senior Employee Recruiter",
-      "location": "JR372327",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Japan---Tokyo/Senior-Employee-Recruiter_JR372327",
-      "source": "Workday",
-      "posted": "2026-12-23T19:14:00.326944+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Senior Salesforce Developer- SMTS",
-      "location": "JR373781",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Senior-Salesforce-Developer--SMTS_JR373781",
-      "source": "Workday",
-      "posted": "2026-12-23T19:14:00.326938+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Account Executive - Mid Market - Germany",
-      "location": "JR373789",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Germany---Frankfurt/Account-Executive---Mid-Market---Germany_JR373789",
-      "source": "Workday",
-      "posted": "2026-12-23T19:14:00.326931+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Industry Advisor",
-      "location": "JR373434",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Japan---Tokyo/Industry-Advisor_JR373434",
-      "source": "Workday",
-      "posted": "2026-12-23T19:14:00.326925+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Offensive Security Researcher",
-      "location": "JR363149",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Offensive-Security--Red-Team_JR363149",
-      "source": "Workday",
-      "posted": "2026-12-23T19:14:00.326919+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Senior Offensive Security Researcher",
-      "location": "JR373408",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Senior-Offensive-Security-Researcher_JR373408",
-      "source": "Workday",
-      "posted": "2026-12-23T19:14:00.326913+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Account Executive (New Business) \u2013 Data Foundation: MuleSoft & Informatica",
-      "location": "JR373792",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Germany---Munich/Account-Executive--New-Business----Data-Foundation--MuleSoft---Informatica_JR373792",
-      "source": "Workday",
-      "posted": "2026-12-23T19:14:00.326908+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Named Account Executive",
-      "location": "JR373733",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Argentina---Buenos-Aires/Named-Account-Executive_JR373733",
-      "source": "Workday",
-      "posted": "2026-12-23T19:14:00.326896+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Named Account Executive",
-      "location": "JR368258",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Named-Account-Executive_JR368258",
-      "source": "Workday",
-      "posted": "2026-12-23T19:14:00.326830+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Named Account Executive - Non profit",
-      "location": "JR368256",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Named-Account-Executive---Non-profit_JR368256",
-      "source": "Workday",
-      "posted": "2026-12-23T19:13:59.341827+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Senior Designer",
-      "location": "JR363175",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Senior-Art-Director_JR363175",
-      "source": "Workday",
-      "posted": "2026-12-23T19:13:59.341822+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Front-end / AI Developer, Lead",
-      "location": "JR370401",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Experimentation-Developer--Lead_JR370401",
-      "source": "Workday",
-      "posted": "2026-12-23T19:13:59.341817+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Enterprise Account Executive - Listen Labs",
-      "location": "JR373810",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Enterprise-Account-Executive---Listen-Labs_JR373810",
-      "source": "Workday",
-      "posted": "2026-12-23T19:13:59.341811+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Cloud Account Executive",
-      "location": "JR371420",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Cloud-Account-Executive_JR371420",
-      "source": "Workday",
-      "posted": "2026-12-23T19:13:59.341806+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "AVP Sales, Data Foundations+ - State, Local & Canada",
-      "location": "JR371883",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/AVP-Sales--Data-Foundations----State--Local---Canada_JR371883",
-      "source": "Workday",
-      "posted": "2026-12-23T19:13:59.341800+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "AVP Sales, Data Foundations+ - U.S. Federal",
-      "location": "JR371884",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/AVP-Sales--Data-Foundations----US-Federal_JR371884",
-      "source": "Workday",
-      "posted": "2026-12-23T19:13:59.341794+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Strategic Partner Marketing Senior Manager",
-      "location": "JR371861",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Georgia---Atlanta/Partner-Marketing-Sr-Lead---A-C-Co-Marketing_JR371861",
-      "source": "Workday",
-      "posted": "2026-12-23T19:13:59.341789+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Product Marketing Senior Manager",
-      "location": "JR370459",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Georgia---Atlanta/Product-Marketing-Senior-Manager_JR370459",
-      "source": "Workday",
-      "posted": "2026-12-23T19:13:59.341784+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Named Account Executive, Federal Civilian",
-      "location": "JR361795",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/Named-Account-Executive--Federal-Civilian_JR361795-1",
-      "source": "Workday",
-      "posted": "2026-12-23T19:13:59.341778+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Named Account Executive",
-      "location": "JR372199",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Chile---Santiago/Named-Account-Executive_JR372199",
-      "source": "Workday",
-      "posted": "2026-12-23T19:13:59.341772+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "Territory Account Executive, SMB",
-      "location": "JR274174",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Argentina---Buenos-Aires/Territory-Account-Executive---SMB_JR274174",
-      "source": "Workday",
-      "posted": "2026-12-23T19:13:59.341765+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Salesforce",
-      "title": "VP, Chief Operating Officer, Listen Labs",
-      "location": "JR373823",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/VP--Chief-Operating-Officer--Listen-Labs_JR373823",
-      "source": "Workday",
-      "posted": "2026-12-23T19:13:59.341655+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
       "company": "Render",
       "title": "Lifecycle Marketing Lead",
       "location": "Remote: United States",
@@ -4247,6 +4104,281 @@
       "posted": "2026-12-23T18:00:21+00:00",
       "h1b_sponsor": "unknown",
       "years_min": 3,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Senior/Principal Forward Deployed Engineer - Agentic Voice",
+      "location": "JR349580",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Senior-Principal-Forward-Deployed-Engineer---Agentic-Voice_JR349580",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:01.516229+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Sales Development Representative (Taiwan Market)",
+      "location": "JR368161",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Taiwan---Remote/Sales-Development-Representative--Taiwan-Market-_JR368161",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:01.516209+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Territory Account Executive - Travel, Transportation & Hospitality",
+      "location": "JR371844",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Territory-Account-Executive---Travel--Transportation---Hospitality_JR371844",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:01.516200+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Senior Employee Recruiter",
+      "location": "JR372327",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Japan---Tokyo/Senior-Employee-Recruiter_JR372327",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:01.516186+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Senior Salesforce Developer- SMTS",
+      "location": "JR373781",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Senior-Salesforce-Developer--SMTS_JR373781",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:01.516176+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Account Executive - Mid Market - Germany",
+      "location": "JR373789",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Germany---Frankfurt/Account-Executive---Mid-Market---Germany_JR373789",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:01.516165+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Industry Advisor",
+      "location": "JR373434",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Japan---Tokyo/Industry-Advisor_JR373434",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:01.516156+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Offensive Security Researcher",
+      "location": "JR363149",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Offensive-Security--Red-Team_JR363149",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:01.516148+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Senior Offensive Security Researcher",
+      "location": "JR373408",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Senior-Offensive-Security-Researcher_JR373408",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:01.516139+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Account Executive (New Business) \u2013 Data Foundation: MuleSoft & Informatica",
+      "location": "JR373792",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Germany---Munich/Account-Executive--New-Business----Data-Foundation--MuleSoft---Informatica_JR373792",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:01.516130+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Named Account Executive",
+      "location": "JR373733",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Argentina---Buenos-Aires/Named-Account-Executive_JR373733",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:01.516116+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Named Account Executive",
+      "location": "JR368258",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Named-Account-Executive_JR368258",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:01.516070+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Named Account Executive - Non profit",
+      "location": "JR368256",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Named-Account-Executive---Non-profit_JR368256",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:00.603446+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Senior Designer",
+      "location": "JR363175",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Senior-Art-Director_JR363175",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:00.603438+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Front-end / AI Developer, Lead",
+      "location": "JR370401",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Experimentation-Developer--Lead_JR370401",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:00.603431+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Enterprise Account Executive - Listen Labs",
+      "location": "JR373810",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Enterprise-Account-Executive---Listen-Labs_JR373810",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:00.603423+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Cloud Account Executive",
+      "location": "JR371420",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Cloud-Account-Executive_JR371420",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:00.603415+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "AVP Sales, Data Foundations+ - State, Local & Canada",
+      "location": "JR371883",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/AVP-Sales--Data-Foundations----State--Local---Canada_JR371883",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:00.603407+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "AVP Sales, Data Foundations+ - U.S. Federal",
+      "location": "JR371884",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/AVP-Sales--Data-Foundations----US-Federal_JR371884",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:00.603398+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Strategic Partner Marketing Senior Manager",
+      "location": "JR371861",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Georgia---Atlanta/Partner-Marketing-Sr-Lead---A-C-Co-Marketing_JR371861",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:00.603390+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Product Marketing Senior Manager",
+      "location": "JR370459",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Georgia---Atlanta/Product-Marketing-Senior-Manager_JR370459",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:00.603382+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Named Account Executive, Federal Civilian",
+      "location": "JR361795",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/Named-Account-Executive--Federal-Civilian_JR361795-1",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:00.603375+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Named Account Executive",
+      "location": "JR372199",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Chile---Santiago/Named-Account-Executive_JR372199",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:00.603366+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "Territory Account Executive, SMB",
+      "location": "JR274174",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Argentina---Buenos-Aires/Territory-Account-Executive---SMB_JR274174",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:00.603356+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Salesforce",
+      "title": "VP, Chief Operating Officer, Listen Labs",
+      "location": "JR373823",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/VP--Chief-Operating-Officer--Listen-Labs_JR373823",
+      "source": "Workday",
+      "posted": "2026-12-23T17:58:00.603347+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
       "years_max": null
     },
     {
@@ -7624,17 +7756,6 @@
       "posted": "2026-12-23T12:07:28-05:00",
       "h1b_sponsor": "unknown",
       "years_min": 8,
-      "years_max": null
-    },
-    {
-      "company": "Pinterest",
-      "title": "Sr. Lead Counsel, Labor & Employment  ",
-      "location": "San Francisco, CA; Remote, US",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8234110",
-      "source": "Greenhouse",
-      "posted": "2026-12-23T12:06:41-05:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 10,
       "years_max": null
     },
     {
@@ -11642,17 +11763,6 @@
       "years_max": null
     },
     {
-      "company": "Salesforce",
-      "title": "Named Account Executive, Higher Education (Southeast)",
-      "location": "JR361787",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Georgia---Remote/Named-Account-Executive--Higher-Education_JR361787",
-      "source": "Workday",
-      "posted": "2026-12-22T19:14:00.326966+00:00",
-      "h1b_sponsor": "yes",
-      "years_min": null,
-      "years_max": null
-    },
-    {
       "company": "Databricks",
       "title": "Sr. Counsel, Competition ",
       "location": "Bellevue, Washington; Seattle, Washington; Washington, D.C.",
@@ -12654,6 +12764,17 @@
       "years_max": null
     },
     {
+      "company": "Salesforce",
+      "title": "Named Account Executive, Higher Education (Southeast)",
+      "location": "JR361787",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Georgia---Remote/Named-Account-Executive--Higher-Education_JR361787",
+      "source": "Workday",
+      "posted": "2026-12-22T17:58:01.516220+00:00",
+      "h1b_sponsor": "yes",
+      "years_min": null,
+      "years_max": null
+    },
+    {
       "company": "Spacex",
       "title": "Supplier Development Engineer (Starship)",
       "location": "Starbase, TX",
@@ -13207,7 +13328,7 @@
       "company": "Samsara",
       "title": "Account Development Representative II - Atlanta",
       "location": "Atlanta, Georgia, United States",
-      "url": "https://www.samsara.com/company/careers/roles/8319771?gh_jid=8319771",
+      "url": "https://www.samsara.com/company/careers/roles/8325046?gh_jid=8325046",
       "source": "Greenhouse",
       "posted": "2026-12-22T16:02:12-05:00",
       "h1b_sponsor": "unknown",
@@ -13218,7 +13339,7 @@
       "company": "Samsara",
       "title": "Account Development Representative II - Atlanta",
       "location": "Atlanta, Georgia, United States",
-      "url": "https://www.samsara.com/company/careers/roles/8325046?gh_jid=8325046",
+      "url": "https://www.samsara.com/company/careers/roles/8319771?gh_jid=8319771",
       "source": "Greenhouse",
       "posted": "2026-12-22T16:02:12-05:00",
       "h1b_sponsor": "unknown",
@@ -21179,17 +21300,6 @@
       "years_max": null
     },
     {
-      "company": "Reveleer",
-      "title": "Principal Analyst, Actuarial Services",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-principal-analyst-actuarial-services-reveleer-1139379",
-      "source": "RemoteOK",
-      "posted": "2026-12-21T21:40:07+00:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 10,
-      "years_max": null
-    },
-    {
       "company": "Twilio",
       "title": "Senior Partner Development Manager",
       "location": "Remote - Japan",
@@ -21220,17 +21330,6 @@
       "posted": "2026-12-21T21:09:13-05:00",
       "h1b_sponsor": "unknown",
       "years_min": 5,
-      "years_max": null
-    },
-    {
-      "company": "Think Ahead",
-      "title": "Software Delivery Manager",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-delivery-manager-think-ahead-1139377",
-      "source": "RemoteOK",
-      "posted": "2026-12-21T21:00:07+00:00",
-      "h1b_sponsor": "unknown",
-      "years_min": null,
       "years_max": null
     },
     {
@@ -21286,17 +21385,6 @@
       "posted": "2026-12-21T20:31:21-05:00",
       "h1b_sponsor": "unknown",
       "years_min": 8,
-      "years_max": null
-    },
-    {
-      "company": "ClickHouse",
-      "title": "GTM Data Lead",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375",
-      "source": "RemoteOK",
-      "posted": "2026-12-21T20:20:07+00:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 6,
       "years_max": null
     },
     {
@@ -21421,17 +21509,6 @@
       "years_max": null
     },
     {
-      "company": "ClickHouse",
-      "title": "Marketing Data Lead",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-marketing-data-lead-clickhouse-1139372",
-      "source": "RemoteOK",
-      "posted": "2026-12-21T19:20:07+00:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 6,
-      "years_max": null
-    },
-    {
       "company": "Fluidstack",
       "title": "Energy Policy Lead, Multistate",
       "location": "Austin, TX",
@@ -21484,17 +21561,6 @@
       "posted": "2026-12-21T19:02:38-05:00",
       "h1b_sponsor": "yes",
       "years_min": 5,
-      "years_max": null
-    },
-    {
-      "company": "AppGate Cybersecurity, Inc.",
-      "title": "Senior Product Manager, Integrations",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-integrations-appgate-cybersecurity-inc-1139371",
-      "source": "RemoteOK",
-      "posted": "2026-12-21T19:00:06+00:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 7,
       "years_max": null
     },
     {
@@ -24525,8 +24591,8 @@
     {
       "company": "Samsara",
       "title": "Account Development Representative II - Toronto",
-      "location": "Remote - Canada; Remote - Toronto",
-      "url": "https://www.samsara.com/company/careers/roles/8207926?gh_jid=8207926",
+      "location": "Remote - Ontario",
+      "url": "https://www.samsara.com/company/careers/roles/8332749?gh_jid=8332749",
       "source": "Greenhouse",
       "posted": "2026-12-21T07:16:55-05:00",
       "h1b_sponsor": "unknown",
@@ -24536,8 +24602,8 @@
     {
       "company": "Samsara",
       "title": "Account Development Representative II - Toronto",
-      "location": "Remote - Ontario",
-      "url": "https://www.samsara.com/company/careers/roles/8332749?gh_jid=8332749",
+      "location": "Remote - Canada; Remote - Toronto",
+      "url": "https://www.samsara.com/company/careers/roles/8207926?gh_jid=8207926",
       "source": "Greenhouse",
       "posted": "2026-12-21T07:16:55-05:00",
       "h1b_sponsor": "unknown",
@@ -28574,7 +28640,7 @@
       "company": "Samsara",
       "title": "Account Development Representative II - Phoenix",
       "location": "Phoenix, Arizona, United States",
-      "url": "https://www.samsara.com/company/careers/roles/8325045?gh_jid=8325045",
+      "url": "https://www.samsara.com/company/careers/roles/8094314?gh_jid=8094314",
       "source": "Greenhouse",
       "posted": "2026-12-18T17:47:36-05:00",
       "h1b_sponsor": "unknown",
@@ -28585,7 +28651,7 @@
       "company": "Samsara",
       "title": "Account Development Representative II - Phoenix",
       "location": "Phoenix, Arizona, United States",
-      "url": "https://www.samsara.com/company/careers/roles/8094314?gh_jid=8094314",
+      "url": "https://www.samsara.com/company/careers/roles/8325045?gh_jid=8325045",
       "source": "Greenhouse",
       "posted": "2026-12-18T17:47:36-05:00",
       "h1b_sponsor": "unknown",
@@ -31719,8 +31785,8 @@
     {
       "company": "Samsara",
       "title": "Senior Manager, Software Engineering, Infrastructure",
-      "location": "Remote - US",
-      "url": "https://www.samsara.com/company/careers/roles/8148638?gh_jid=8148638",
+      "location": "Remote - Canada",
+      "url": "https://www.samsara.com/company/careers/roles/8221852?gh_jid=8221852",
       "source": "Greenhouse",
       "posted": "2026-12-18T09:47:32-05:00",
       "h1b_sponsor": "unknown",
@@ -31730,8 +31796,8 @@
     {
       "company": "Samsara",
       "title": "Senior Manager, Software Engineering, Infrastructure",
-      "location": "Remote - Canada",
-      "url": "https://www.samsara.com/company/careers/roles/8221852?gh_jid=8221852",
+      "location": "Remote - US",
+      "url": "https://www.samsara.com/company/careers/roles/8148638?gh_jid=8148638",
       "source": "Greenhouse",
       "posted": "2026-12-18T09:47:32-05:00",
       "h1b_sponsor": "unknown",
@@ -39604,17 +39670,6 @@
       "years_max": null
     },
     {
-      "company": "Samsara",
-      "title": "Senior Sales Engineer, DACH",
-      "location": "Remote - Germany",
-      "url": "https://www.samsara.com/company/careers/roles/8359152?gh_jid=8359152",
-      "source": "Greenhouse",
-      "posted": "2026-12-17T08:17:58-05:00",
-      "h1b_sponsor": "unknown",
-      "years_min": null,
-      "years_max": null
-    },
-    {
       "company": "Stripe",
       "title": "Staff Program Manager, Security Business Enablement",
       "location": "US - National",
@@ -43137,17 +43192,6 @@
     {
       "company": "Samsara",
       "title": "Sr. Manager, Agents",
-      "location": "Remote - Canada",
-      "url": "https://www.samsara.com/company/careers/roles/8381399?gh_jid=8381399",
-      "source": "Greenhouse",
-      "posted": "2026-12-16T12:25:50-05:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 10,
-      "years_max": null
-    },
-    {
-      "company": "Samsara",
-      "title": "Sr. Manager, Agents",
       "location": "Remote - US",
       "url": "https://www.samsara.com/company/careers/roles/8374913?gh_jid=8374913",
       "source": "Greenhouse",
@@ -43158,20 +43202,20 @@
     },
     {
       "company": "Samsara",
-      "title": "Sr. Product Marketing Manager",
-      "location": "Remote - Mexico",
-      "url": "https://www.samsara.com/company/careers/roles/8366794?gh_jid=8366794",
+      "title": "Sr. Manager, Agents",
+      "location": "Remote - Canada",
+      "url": "https://www.samsara.com/company/careers/roles/8381399?gh_jid=8381399",
       "source": "Greenhouse",
-      "posted": "2026-12-16T12:25:48-05:00",
+      "posted": "2026-12-16T12:25:50-05:00",
       "h1b_sponsor": "unknown",
-      "years_min": null,
+      "years_min": 10,
       "years_max": null
     },
     {
       "company": "Samsara",
       "title": "Senior Manager, Software Engineering - AI Developer Productivity (Dev Agents and SRE AI)",
-      "location": "Remote - US",
-      "url": "https://www.samsara.com/company/careers/roles/8374911?gh_jid=8374911",
+      "location": "Remote - Canada",
+      "url": "https://www.samsara.com/company/careers/roles/8387002?gh_jid=8387002",
       "source": "Greenhouse",
       "posted": "2026-12-16T12:25:43-05:00",
       "h1b_sponsor": "unknown",
@@ -43181,8 +43225,8 @@
     {
       "company": "Samsara",
       "title": "Senior Manager, Software Engineering - AI Developer Productivity (Dev Agents and SRE AI)",
-      "location": "Remote - Canada",
-      "url": "https://www.samsara.com/company/careers/roles/8387002?gh_jid=8387002",
+      "location": "Remote - US",
+      "url": "https://www.samsara.com/company/careers/roles/8374911?gh_jid=8374911",
       "source": "Greenhouse",
       "posted": "2026-12-16T12:25:43-05:00",
       "h1b_sponsor": "unknown",
@@ -43500,8 +43544,8 @@
     {
       "company": "Samsara",
       "title": "Staff Application Security Engineer",
-      "location": "United Kingdom",
-      "url": "https://www.samsara.com/company/careers/roles/8180630?gh_jid=8180630",
+      "location": "Remote - Seattle",
+      "url": "https://www.samsara.com/company/careers/roles/8205118?gh_jid=8205118",
       "source": "Greenhouse",
       "posted": "2026-12-16T12:21:47-05:00",
       "h1b_sponsor": "unknown",
@@ -43522,17 +43566,6 @@
     {
       "company": "Samsara",
       "title": "Staff Application Security Engineer",
-      "location": "Remote - NYC",
-      "url": "https://www.samsara.com/company/careers/roles/8205146?gh_jid=8205146",
-      "source": "Greenhouse",
-      "posted": "2026-12-16T12:21:47-05:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 10,
-      "years_max": null
-    },
-    {
-      "company": "Samsara",
-      "title": "Staff Application Security Engineer",
       "location": "Remote - DC",
       "url": "https://www.samsara.com/company/careers/roles/8205139?gh_jid=8205139",
       "source": "Greenhouse",
@@ -43544,8 +43577,19 @@
     {
       "company": "Samsara",
       "title": "Staff Application Security Engineer",
-      "location": "Remote - Seattle",
-      "url": "https://www.samsara.com/company/careers/roles/8205118?gh_jid=8205118",
+      "location": "United Kingdom",
+      "url": "https://www.samsara.com/company/careers/roles/8180630?gh_jid=8180630",
+      "source": "Greenhouse",
+      "posted": "2026-12-16T12:21:47-05:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 10,
+      "years_max": null
+    },
+    {
+      "company": "Samsara",
+      "title": "Staff Application Security Engineer",
+      "location": "Remote - NYC",
+      "url": "https://www.samsara.com/company/careers/roles/8205146?gh_jid=8205146",
       "source": "Greenhouse",
       "posted": "2026-12-16T12:21:47-05:00",
       "h1b_sponsor": "unknown",
@@ -50657,17 +50701,6 @@
       "h1b_sponsor": "unknown",
       "years_min": 3,
       "years_max": 5
-    },
-    {
-      "company": "Roblox",
-      "title": "Senior Software Engineer, Realtime Analytics Platform",
-      "location": "San Mateo, CA, United States",
-      "url": "https://careers.roblox.com/jobs/8287853?gh_jid=8287853",
-      "source": "Greenhouse",
-      "posted": "2026-12-15T12:22:22-05:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 6,
-      "years_max": null
     },
     {
       "company": "Roblox",
@@ -74960,23 +74993,12 @@
     {
       "company": "Okta",
       "title": "Senior Software Engineer",
-      "location": "Bengaluru, India",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8039085",
+      "location": "Toronto, ON, Canada",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401257",
       "source": "Greenhouse",
       "posted": "2026-12-11T12:37:26-05:00",
       "h1b_sponsor": "unknown",
       "years_min": 4,
-      "years_max": null
-    },
-    {
-      "company": "Okta",
-      "title": "Senior Software Engineer",
-      "location": "Toronto, ON, Canada",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396761",
-      "source": "Greenhouse",
-      "posted": "2026-12-11T12:37:26-05:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 5,
       "years_max": null
     },
     {
@@ -75004,8 +75026,8 @@
     {
       "company": "Okta",
       "title": "Senior Software Engineer",
-      "location": "Toronto, ON, Canada",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401257",
+      "location": "San Francisco, CA, United States",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359949",
       "source": "Greenhouse",
       "posted": "2026-12-11T12:37:26-05:00",
       "h1b_sponsor": "unknown",
@@ -75015,12 +75037,23 @@
     {
       "company": "Okta",
       "title": "Senior Software Engineer",
-      "location": "San Francisco, CA, United States",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359949",
+      "location": "Bengaluru, India",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8039085",
       "source": "Greenhouse",
       "posted": "2026-12-11T12:37:26-05:00",
       "h1b_sponsor": "unknown",
       "years_min": 4,
+      "years_max": null
+    },
+    {
+      "company": "Okta",
+      "title": "Senior Software Engineer",
+      "location": "Toronto, ON, Canada",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396761",
+      "source": "Greenhouse",
+      "posted": "2026-12-11T12:37:26-05:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 5,
       "years_max": null
     },
     {
@@ -75159,22 +75192,22 @@
       "company": "Okta",
       "title": "Senior Software Engineer in Test",
       "location": "Toronto, ON, Canada",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359861",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8143141",
       "source": "Greenhouse",
       "posted": "2026-12-11T12:37:26-05:00",
       "h1b_sponsor": "unknown",
-      "years_min": 5,
+      "years_min": 4,
       "years_max": null
     },
     {
       "company": "Okta",
       "title": "Senior Software Engineer in Test",
       "location": "Toronto, ON, Canada",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8143141",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359861",
       "source": "Greenhouse",
       "posted": "2026-12-11T12:37:26-05:00",
       "h1b_sponsor": "unknown",
-      "years_min": 4,
+      "years_min": 5,
       "years_max": null
     },
     {
@@ -75235,8 +75268,8 @@
     {
       "company": "Okta",
       "title": "Senior Software Engineer, OIG",
-      "location": "Toronto, Ontario, Canada",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8264443",
+      "location": "San Francisco, CA, United States",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243128",
       "source": "Greenhouse",
       "posted": "2026-12-11T12:37:26-05:00",
       "h1b_sponsor": "unknown",
@@ -75257,8 +75290,8 @@
     {
       "company": "Okta",
       "title": "Senior Software Engineer, OIG",
-      "location": "San Francisco, CA, United States",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243128",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8264443",
       "source": "Greenhouse",
       "posted": "2026-12-11T12:37:26-05:00",
       "h1b_sponsor": "unknown",
@@ -75564,17 +75597,6 @@
     },
     {
       "company": "Okta",
-      "title": "Staff Product Security Engineer, PSIRT",
-      "location": "Dublin",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8087739",
-      "source": "Greenhouse",
-      "posted": "2026-12-11T12:37:26-05:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 6,
-      "years_max": null
-    },
-    {
-      "company": "Okta",
       "title": "Staff Product Security Engineer, Reviews",
       "location": "Toronto, Ontario, Canada",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8156825",
@@ -75587,8 +75609,8 @@
     {
       "company": "Okta",
       "title": "Staff Site Reliability Engineer",
-      "location": "Washington D.C.",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464418",
+      "location": "Maryland Remote",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458121",
       "source": "Greenhouse",
       "posted": "2026-12-11T12:37:26-05:00",
       "h1b_sponsor": "unknown",
@@ -75598,8 +75620,8 @@
     {
       "company": "Okta",
       "title": "Staff Site Reliability Engineer",
-      "location": "Maryland Remote",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458121",
+      "location": "Washington D.C.",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464418",
       "source": "Greenhouse",
       "posted": "2026-12-11T12:37:26-05:00",
       "h1b_sponsor": "unknown",
@@ -75642,74 +75664,8 @@
     {
       "company": "Okta",
       "title": "Staff Software Engineer",
-      "location": "Bellevue, WA, United States",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359934",
-      "source": "Greenhouse",
-      "posted": "2026-12-11T12:37:26-05:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 6,
-      "years_max": null
-    },
-    {
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Toronto, ON, Canada",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359831",
-      "source": "Greenhouse",
-      "posted": "2026-12-11T12:37:26-05:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 7,
-      "years_max": null
-    },
-    {
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7599312",
-      "source": "Greenhouse",
-      "posted": "2026-12-11T12:37:26-05:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 7,
-      "years_max": null
-    },
-    {
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450541",
-      "source": "Greenhouse",
-      "posted": "2026-12-11T12:37:26-05:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 8,
-      "years_max": null
-    },
-    {
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Bengaluru",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8161278",
-      "source": "Greenhouse",
-      "posted": "2026-12-11T12:37:26-05:00",
-      "h1b_sponsor": "unknown",
-      "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Okta",
-      "title": "Staff Software Engineer",
       "location": "Washington D.C.",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385710",
-      "source": "Greenhouse",
-      "posted": "2026-12-11T12:37:26-05:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 7,
-      "years_max": null
-    },
-    {
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Bengaluru, India",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8147075",
       "source": "Greenhouse",
       "posted": "2026-12-11T12:37:26-05:00",
       "h1b_sponsor": "unknown",
@@ -75730,12 +75686,78 @@
     {
       "company": "Okta",
       "title": "Staff Software Engineer",
+      "location": "Bellevue, WA, United States",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359934",
+      "source": "Greenhouse",
+      "posted": "2026-12-11T12:37:26-05:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 6,
+      "years_max": null
+    },
+    {
+      "company": "Okta",
+      "title": "Staff Software Engineer",
+      "location": "Bengaluru, India",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8147075",
+      "source": "Greenhouse",
+      "posted": "2026-12-11T12:37:26-05:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 7,
+      "years_max": null
+    },
+    {
+      "company": "Okta",
+      "title": "Staff Software Engineer",
+      "location": "Bengaluru",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450541",
+      "source": "Greenhouse",
+      "posted": "2026-12-11T12:37:26-05:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 8,
+      "years_max": null
+    },
+    {
+      "company": "Okta",
+      "title": "Staff Software Engineer",
       "location": "Bengaluru, India",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8266577",
       "source": "Greenhouse",
       "posted": "2026-12-11T12:37:26-05:00",
       "h1b_sponsor": "unknown",
       "years_min": 8,
+      "years_max": null
+    },
+    {
+      "company": "Okta",
+      "title": "Staff Software Engineer",
+      "location": "Bengaluru",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7599312",
+      "source": "Greenhouse",
+      "posted": "2026-12-11T12:37:26-05:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 7,
+      "years_max": null
+    },
+    {
+      "company": "Okta",
+      "title": "Staff Software Engineer",
+      "location": "Bengaluru",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8161278",
+      "source": "Greenhouse",
+      "posted": "2026-12-11T12:37:26-05:00",
+      "h1b_sponsor": "unknown",
+      "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Okta",
+      "title": "Staff Software Engineer",
+      "location": "Toronto, ON, Canada",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359831",
+      "source": "Greenhouse",
+      "posted": "2026-12-11T12:37:26-05:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 7,
       "years_max": null
     },
     {
@@ -75950,23 +75972,23 @@
     {
       "company": "Okta",
       "title": "Strategic Account Executive ",
-      "location": "Sydney, Australia",
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8287817",
-      "source": "Greenhouse",
-      "posted": "2026-12-11T12:37:26-05:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 10,
-      "years_max": null
-    },
-    {
-      "company": "Okta",
-      "title": "Strategic Account Executive ",
       "location": "Texas",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8054427",
       "source": "Greenhouse",
       "posted": "2026-12-11T12:37:26-05:00",
       "h1b_sponsor": "unknown",
       "years_min": null,
+      "years_max": null
+    },
+    {
+      "company": "Okta",
+      "title": "Strategic Account Executive ",
+      "location": "Sydney, Australia",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8287817",
+      "source": "Greenhouse",
+      "posted": "2026-12-11T12:37:26-05:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 10,
       "years_max": null
     },
     {
@@ -77941,8 +77963,8 @@
     {
       "company": "Anthropic",
       "title": "Business Development Representative",
-      "location": "San Francisco, CA | New York City, NY",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5396186008",
+      "location": "Tokyo, Japan",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496157008",
       "source": "Greenhouse",
       "posted": "2026-12-10T15:06:58-05:00",
       "h1b_sponsor": "yes",
@@ -77952,8 +77974,8 @@
     {
       "company": "Anthropic",
       "title": "Business Development Representative",
-      "location": "Tokyo, Japan",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496157008",
+      "location": "San Francisco, CA | New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5396186008",
       "source": "Greenhouse",
       "posted": "2026-12-10T15:06:58-05:00",
       "h1b_sponsor": "yes",
@@ -101910,17 +101932,6 @@
     {
       "company": "Samsara",
       "title": "Account Executive, Commercial ( West)",
-      "location": "Remote - US",
-      "url": "https://www.samsara.com/company/careers/roles/8162025?gh_jid=8162025",
-      "source": "Greenhouse",
-      "posted": "2026-12-02T10:47:46-05:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 1,
-      "years_max": null
-    },
-    {
-      "company": "Samsara",
-      "title": "Account Executive, Commercial ( West)",
       "location": "Remote - CO; Remote - GA; Remote - UT",
       "url": "https://www.samsara.com/company/careers/roles/8331538?gh_jid=8331538",
       "source": "Greenhouse",
@@ -101934,6 +101945,17 @@
       "title": "Account Executive, Commercial ( West)",
       "location": "Remote - AZ; Remote - CA",
       "url": "https://www.samsara.com/company/careers/roles/8162024?gh_jid=8162024",
+      "source": "Greenhouse",
+      "posted": "2026-12-02T10:47:46-05:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 1,
+      "years_max": null
+    },
+    {
+      "company": "Samsara",
+      "title": "Account Executive, Commercial ( West)",
+      "location": "Remote - US",
+      "url": "https://www.samsara.com/company/careers/roles/8162025?gh_jid=8162025",
       "source": "Greenhouse",
       "posted": "2026-12-02T10:47:46-05:00",
       "h1b_sponsor": "unknown",
@@ -102042,8 +102064,8 @@
     {
       "company": "Samsara",
       "title": "Enterprise Account Executive",
-      "location": "Remote - TX; Remote - US",
-      "url": "https://www.samsara.com/company/careers/roles/8170578?gh_jid=8170578",
+      "location": "San Francisco, CA, United States",
+      "url": "https://www.samsara.com/company/careers/roles/8042135?gh_jid=8042135",
       "source": "Greenhouse",
       "posted": "2026-12-02T10:47:46-05:00",
       "h1b_sponsor": "unknown",
@@ -102053,8 +102075,8 @@
     {
       "company": "Samsara",
       "title": "Enterprise Account Executive",
-      "location": "San Francisco, CA, United States",
-      "url": "https://www.samsara.com/company/careers/roles/8042135?gh_jid=8042135",
+      "location": "Remote - TX; Remote - US",
+      "url": "https://www.samsara.com/company/careers/roles/8170578?gh_jid=8170578",
       "source": "Greenhouse",
       "posted": "2026-12-02T10:47:46-05:00",
       "h1b_sponsor": "unknown",
@@ -102108,17 +102130,6 @@
     {
       "company": "Samsara",
       "title": "Lead Design Engineer",
-      "location": "Remote - Canada",
-      "url": "https://www.samsara.com/company/careers/roles/8359997?gh_jid=8359997",
-      "source": "Greenhouse",
-      "posted": "2026-12-02T10:47:46-05:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 8,
-      "years_max": null
-    },
-    {
-      "company": "Samsara",
-      "title": "Lead Design Engineer",
       "location": "Remote - US",
       "url": "https://www.samsara.com/company/careers/roles/8359994?gh_jid=8359994",
       "source": "Greenhouse",
@@ -102129,9 +102140,9 @@
     },
     {
       "company": "Samsara",
-      "title": "Lead Product Designer",
+      "title": "Lead Design Engineer",
       "location": "Remote - Canada",
-      "url": "https://www.samsara.com/company/careers/roles/8358689?gh_jid=8358689",
+      "url": "https://www.samsara.com/company/careers/roles/8359997?gh_jid=8359997",
       "source": "Greenhouse",
       "posted": "2026-12-02T10:47:46-05:00",
       "h1b_sponsor": "unknown",
@@ -102143,6 +102154,17 @@
       "title": "Lead Product Designer",
       "location": "Remote - US",
       "url": "https://www.samsara.com/company/careers/roles/8358687?gh_jid=8358687",
+      "source": "Greenhouse",
+      "posted": "2026-12-02T10:47:46-05:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 8,
+      "years_max": null
+    },
+    {
+      "company": "Samsara",
+      "title": "Lead Product Designer",
+      "location": "Remote - Canada",
+      "url": "https://www.samsara.com/company/careers/roles/8358689?gh_jid=8358689",
       "source": "Greenhouse",
       "posted": "2026-12-02T10:47:46-05:00",
       "h1b_sponsor": "unknown",
@@ -102185,17 +102207,6 @@
     {
       "company": "Samsara",
       "title": "Public Sector Major Account Executive",
-      "location": "Remote - AZ; Remote - CA; Remote - NY; Remote - TX",
-      "url": "https://www.samsara.com/company/careers/roles/8325481?gh_jid=8325481",
-      "source": "Greenhouse",
-      "posted": "2026-12-02T10:47:46-05:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 5,
-      "years_max": null
-    },
-    {
-      "company": "Samsara",
-      "title": "Public Sector Major Account Executive",
       "location": "Remote - CA; Remote - FL; Remote - OH; Remote - TX",
       "url": "https://www.samsara.com/company/careers/roles/8325483?gh_jid=8325483",
       "source": "Greenhouse",
@@ -102217,9 +102228,20 @@
     },
     {
       "company": "Samsara",
+      "title": "Public Sector Major Account Executive",
+      "location": "Remote - AZ; Remote - CA; Remote - NY; Remote - TX",
+      "url": "https://www.samsara.com/company/careers/roles/8325481?gh_jid=8325481",
+      "source": "Greenhouse",
+      "posted": "2026-12-02T10:47:46-05:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 5,
+      "years_max": null
+    },
+    {
+      "company": "Samsara",
       "title": "Select Major Account Executive (CST)",
-      "location": "Remote - GA; Remote - OH; Remote - TX; Remote - WI",
-      "url": "https://www.samsara.com/company/careers/roles/8325440?gh_jid=8325440",
+      "location": "Remote - Chicago; Remote - IA; Remote - MI",
+      "url": "https://www.samsara.com/company/careers/roles/7818248?gh_jid=7818248",
       "source": "Greenhouse",
       "posted": "2026-12-02T10:47:46-05:00",
       "h1b_sponsor": "unknown",
@@ -102240,19 +102262,8 @@
     {
       "company": "Samsara",
       "title": "Select Major Account Executive (CST)",
-      "location": "Remote - Chicago; Remote - IA; Remote - MI",
-      "url": "https://www.samsara.com/company/careers/roles/7818248?gh_jid=7818248",
-      "source": "Greenhouse",
-      "posted": "2026-12-02T10:47:46-05:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 5,
-      "years_max": null
-    },
-    {
-      "company": "Samsara",
-      "title": "Select Major Account Executive (EST)",
-      "location": "Remote - DE; Remote - MA; Remote - MD; Remote - NJ; Remote - NY; Remote - PA; Remote - RI",
-      "url": "https://www.samsara.com/company/careers/roles/8332757?gh_jid=8332757",
+      "location": "Remote - GA; Remote - OH; Remote - TX; Remote - WI",
+      "url": "https://www.samsara.com/company/careers/roles/8325440?gh_jid=8325440",
       "source": "Greenhouse",
       "posted": "2026-12-02T10:47:46-05:00",
       "h1b_sponsor": "unknown",
@@ -102264,6 +102275,17 @@
       "title": "Select Major Account Executive (EST)",
       "location": "Remote - CT; Remote - MA; Remote - NH; Remote - NJ; Remote - NY; Remote - PA; Remote - PA Metro; Remote - RI",
       "url": "https://www.samsara.com/company/careers/roles/7663706?gh_jid=7663706",
+      "source": "Greenhouse",
+      "posted": "2026-12-02T10:47:46-05:00",
+      "h1b_sponsor": "unknown",
+      "years_min": 5,
+      "years_max": null
+    },
+    {
+      "company": "Samsara",
+      "title": "Select Major Account Executive (EST)",
+      "location": "Remote - DE; Remote - MA; Remote - MD; Remote - NJ; Remote - NY; Remote - PA; Remote - RI",
+      "url": "https://www.samsara.com/company/careers/roles/8332757?gh_jid=8332757",
       "source": "Greenhouse",
       "posted": "2026-12-02T10:47:46-05:00",
       "h1b_sponsor": "unknown",
@@ -120498,17 +120520,6 @@
       "years_max": null
     },
     {
-      "company": "Fluidstack",
-      "title": "Government Relations Lead",
-      "location": "Austin, TX",
-      "url": "https://jobs.ashbyhq.com/fluidstack/0a21f9cb-29b0-4e4d-bd74-b1bbbe5e907f",
-      "source": "Ashby",
-      "posted": "2026-11-12T14:46:18.233+00:00",
-      "h1b_sponsor": "unknown",
-      "years_min": null,
-      "years_max": null
-    },
-    {
       "company": "Grafanalabs",
       "title": "Staff Mobile Engineer - Session Replay | Canada | Remote",
       "location": "Canada (Remote)",
@@ -121956,17 +121967,6 @@
       "url": "https://job-boards.greenhouse.io/togetherai/jobs/5155722007",
       "source": "Greenhouse",
       "posted": "2026-11-10T14:38:12-05:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 8,
-      "years_max": null
-    },
-    {
-      "company": "Robinhood",
-      "title": "Staff Software Engineer, Exchange Platform",
-      "location": "Ljubljana, Slovenia",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8278312?t=gh_src=&gh_jid=8278312",
-      "source": "Greenhouse",
-      "posted": "2026-11-10T13:17:33-05:00",
       "h1b_sponsor": "unknown",
       "years_min": 8,
       "years_max": null
@@ -134479,17 +134479,6 @@
       "years_max": null
     },
     {
-      "company": "Signoz",
-      "title": "Technical Account Executive",
-      "location": "India or EU",
-      "url": "https://jobs.ashbyhq.com/SigNoz/f8df4096-204a-41f7-a79c-5cf71ef79cd8",
-      "source": "Ashby",
-      "posted": "2026-10-13T14:56:46.605+00:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 4,
-      "years_max": 8
-    },
-    {
       "company": "Amperity",
       "title": "Lead Software Development Engineer - Infrastructure",
       "location": "Seattle, WA",
@@ -136247,17 +136236,6 @@
       "posted": "2026-10-05",
       "h1b_sponsor": "unknown",
       "years_min": null,
-      "years_max": null
-    },
-    {
-      "company": "Palo Alto Networks",
-      "title": "Staff Technical Support Engineer - Focused Services",
-      "location": "Bangalore, Karn\u0101taka, India",
-      "url": "https://jobs.paloaltonetworks.com/en/job/bengaluru/staff-technical-support-engineer-focused-services/47263/101567636048",
-      "source": "Radancy",
-      "posted": "2026-10-05",
-      "h1b_sponsor": "unknown",
-      "years_min": 5,
       "years_max": null
     },
     {
@@ -140339,17 +140317,6 @@
       "posted": "2026-09-09T22:33:33.947+00:00",
       "h1b_sponsor": "unknown",
       "years_min": 8,
-      "years_max": null
-    },
-    {
-      "company": "Snowflake",
-      "title": "Manager, Field Marketing - US Majors Financial Services",
-      "location": "US-NY-New York",
-      "url": "https://jobs.ashbyhq.com/snowflake/8106ecf2-a0c4-46da-8cf7-98fc5f3bb50d",
-      "source": "Ashby",
-      "posted": "2026-09-09T19:03:31.002+00:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 5,
       "years_max": null
     },
     {
@@ -147569,17 +147536,6 @@
       "years_max": null
     },
     {
-      "company": "Signoz",
-      "title": "Sr Backend Engineer - AI",
-      "location": "India",
-      "url": "https://jobs.ashbyhq.com/SigNoz/d8fd6b52-8499-4dad-9903-f231e39c996d",
-      "source": "Ashby",
-      "posted": "2026-06-30T05:30:56.907+00:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 5,
-      "years_max": 8
-    },
-    {
       "company": "Applied",
       "title": "Senior Software Engineer - Planning",
       "location": "Tokyo",
@@ -147985,17 +147941,6 @@
       "h1b_sponsor": "unknown",
       "years_min": 5,
       "years_max": 8
-    },
-    {
-      "company": "Signoz",
-      "title": "Staff Backend Engineer - Core",
-      "location": "India",
-      "url": "https://jobs.ashbyhq.com/SigNoz/cad41ada-ef6b-4539-8f37-31666ea16ae7",
-      "source": "Ashby",
-      "posted": "2026-06-21T09:00:14.645+00:00",
-      "h1b_sponsor": "unknown",
-      "years_min": 5,
-      "years_max": 10
     },
     {
       "company": "Cerebras",
@@ -152197,17 +152142,6 @@
       "posted": "2025-12-01T18:08:22.749+00:00",
       "h1b_sponsor": "unknown",
       "years_min": 8,
-      "years_max": null
-    },
-    {
-      "company": "Signoz",
-      "title": "Staff Software Engineer - Frontend",
-      "location": "India",
-      "url": "https://jobs.ashbyhq.com/SigNoz/f25ef5a6-c53f-4f30-9923-1d0cf52118b5",
-      "source": "Ashby",
-      "posted": "2025-11-29T05:23:02.696+00:00",
-      "h1b_sponsor": "unknown",
-      "years_min": null,
       "years_max": null
     },
     {
